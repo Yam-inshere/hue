@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Welcome to Wonderful-Shopping</title>
+    <link rel="stylesheet" href="./stylesheet.css" />
+</head>
+
+<body>
+<main class="container">
+    <h1> ✨ Welcome to Wonderful - Shopping ✨</h1>
+
+    <section class="card" aria-labelledby="card-title">
+        <h2 id="card-title" class="sr-only">Interaktion</h2>
+        <p class="muted">
+            Schön, dass Sie hier sind! Geben Sie den gewünschten Artikel in das Eingabefeld ein.
+        </p>
+
+        <label class="field">
+            <span>Der wundervolle Wunsch:</span>
+            <input id="inputText" type="text" placeholder="Text eingeben" />
+        </label>
+
+        <div class="actions">
+            <button id="runBtn" type="button">Suchen</button>
+        </div>
+
+        <p id="output" class="output muted" aria-live="polite"></p>
+    </section>
+</main>
+
+<script src="./dist/hue2.js" defer></script>
+
+</body>
+</html>
